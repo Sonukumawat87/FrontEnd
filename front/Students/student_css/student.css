@@ -1,0 +1,29 @@
+body{
+    background: fixed;
+    background-color: #ebedee;
+    padding: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 20px;
+    background: linear-gradient(to top,#ebedee, #5899e9);
+    height : 100vh;
+}
+
+.student-card {
+  margin: 0 auto; 
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  max-width: 400px;
+  font-family: Arial, sans-serif;
+}
+
+h1{
+    color: black;
+    text-align: center;
+    background: #5899e9;
+    
+
+  }

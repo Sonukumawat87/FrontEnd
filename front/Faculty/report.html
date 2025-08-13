@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Reports</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css_styles/report.css  ">
+
+</head>
+<body>
+    <h1>Result Reports</h1>
+    
+    <h2>Filters</h2>
+    <form>
+        <p>Course: 
+            <select>
+                <option value="">All Courses</option>
+                <option>CS101 - Programming</option>
+                <option>MATH201 - Calculus</option>
+            </select>
+        </p>
+        
+        <p>Academic Year: 
+            <select>
+                <option value="">All Years</option>
+                <option>2023-24</option>
+                <option>2022-23</option>
+            </select>
+        </p>
+        
+        <p>Semester: 
+            <select>
+                <option value="">All Semesters</option>
+                <option>Fall</option>
+                <option>Spring</option>
+            </select>
+        </p>
+        
+        <p>Grade: 
+            <select>
+                <option value="">All Grades</option>
+                <option>A</option>
+                <option>B</option>
+                <option>C</option>
+                <option>D</option>
+                <option>F</option>
+            </select>
+        </p>
+        
+        <button>Apply Filters</button>
+        <button>Reset</button>
+    </form>
+
+    <h2>Grade Distribution</h2>
+    <table border="1">
+        <tr>
+            <th>Grade</th><th>Count</th><th>Percentage</th>
+        </tr>
+        <tr><td>A</td><td>25</td><td>32%</td></tr>
+        <tr><td>B</td><td>30</td><td>38%</td></tr>
+        <tr><td>C</td><td>15</td><td>19%</td></tr>
+        <tr><td>D</td><td>5</td><td>6%</td></tr>
+        <tr><td>F</td><td>4</td><td>5%</td></tr>
+    </table>
+
+    <h2>Performance Metrics</h2>
+    <table border="1">
+        <tr>
+            <th>Average Score</th>
+            <th>Pass Percentage</th>
+            <th>Total Students</th>
+        </tr>
+        <tr>
+            <td>72.5</td>
+            <td>95%</td>
+            <td>79</td>
+        </tr>
+    </table>
+</body>
+</html>

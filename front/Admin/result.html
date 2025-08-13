@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result Management</title>
+    <link rel="stylesheet" href="Admin_CSS/result.css">
+</head>
+<body>
+    <h1>Result Management</h1>
+    
+    <h2>Upload Results (CSV)</h2>
+    <input type="file" accept=".csv">
+    <button>Upload</button>
+    <p>CSV format: StudentID,CourseCode,Internal,External</p>
+
+    <h2>Add Result</h2>
+    <form>
+        <p>Course*: <select required>
+            <option value="">--Select--</option>
+            <option>CS101 - Programming</option>
+            <option>MATH201 - Calculus</option>
+        </select></p>
+        
+        <p>Student*: <select required>
+            <option value="">--Select--</option>
+            <option>John Doe (S1001)</option>
+            <option>Jane Smith (S1002)</option>
+        </select></p>
+        
+        <p>Internal (0-30): <input type="number" min="0" max="30" required></p>
+        <p>External (0-70): <input type="number" min="0" max="70" required></p>
+        <p>Total: <input type="number" readonly></p>
+        <p>Grade: <select>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+        </select></p>
+        <button>Save</button>
+    </form>
+
+    <h2>Results</h2>
+    <table border="1">
+        <tr>
+            <th>ID</th><th>Student</th><th>Course</th>
+            <th>Internal</th><th>External</th><th>Total</th>
+            <th>Grade</th><th>AY</th><th>Sem</th><th>Actions</th>
+        </tr>
+        <tr>
+            <td>1</td><td>John Doe</td><td>CS101</td>
+            <td>25</td><td>60</td><td>85</td>
+            <td>A</td><td>2023-24</td><td>Fall</td>
+            <td><button>Edit</button> <button>Delete</button></td>
+        </tr>
+        <tr>
+            <td>2</td><td>Jane Smith</td><td>MATH201</td>
+            <td>20</td><td>55</td><td>75</td>
+            <td>B</td><td>2023-24</td><td>Spring</td>
+            <td><button>Edit</button> <button>Delete</button></td>
+        </tr>
+    </table>
+</body>
+</html>

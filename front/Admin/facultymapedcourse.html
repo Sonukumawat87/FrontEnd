@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Course Mapping</title>
+    <link rel="stylesheet" href="Admin_CSS/maped.css">
+</head>
+<body>
+    <h1>Faculty Mapped Course</h1>
+    <h2>Mapping List</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>MappingID</th>
+                <th>Faculty</th>
+                <th>Course</th>
+                <th>Academic Year</th>
+                <th>Semester</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Dr. Smith</td>
+                <td>CS101 - Introduction to Programming</td>
+                <td>2023-24</td>
+                <td>Fall</td>
+                <td>Active</td>
+                <td class="action-buttons">
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Prof. Johnson</td>
+                <td>MATH201 - Calculus II</td>
+                <td>2023-24</td>
+                <td>Spring</td>
+                <td>Active</td>
+                <td class="action-buttons">
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Add/Edit Mapping</h2>
+    <form>
+        <div>
+            <label for="faculty">Faculty*:</label>
+            <select id="faculty" name="faculty" required>
+                <option value="">Select Faculty</option>
+                <option value="1">Dr. Smith</option>
+                <option value="2">Prof. Johnson</option>
+                <option value="3">Dr. Williams</option>
+            </select>
+        </div>
+        
+        <div>
+            <label for="course">Course*:</label>
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option value="1">CS101 - Introduction to Programming</option>
+                <option value="2">MATH201 - Calculus II</option>
+                <option value="3">PHYS101 - Physics Fundamentals</option>
+            </select>
+        </div>
+        
+        <div>
+            <label for="academic_year">Academic Year*:</label>
+            <select id="academic_year" name="academic_year" required>
+                <option value="">Select Academic Year</option>
+                <option value="2023-24">2023-24</option>
+                <option value="2024-25">2024-25</option>
+            </select>
+        </div>
+        
+        <div>
+            <label for="semester">Semester*:</label>
+            <select id="semester" name="semester" required>
+                <option value="">Select Semester</option>
+                <option value="Fall">Fall</option>
+                <option value="Spring">Spring</option>
+                <option value="Summer">Summer</option>
+            </select>
+        </div>
+        
+        <div>
+            <label for="status">Status:</label>
+            <select id="status" name="status">
+                <option value="Active" selected>Active</option>
+                <option value="Inactive">Inactive</option>
+            </select>
+        </div>
+        
+        <button type="submit">Save Mapping</button>
+    </form>
+</body>
+</html>

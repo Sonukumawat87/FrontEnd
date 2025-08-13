@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Results</title>
+    <link rel="stylesheet" href="student_css/viewresult.css">
+</head>
+<body>
+    <h1>My Academic Results</h1>
+    
+    <div>
+        <h2>Filters</h2>
+        <form>
+            <p>Academic Year: 
+                <select>
+                    <option value="">All Years</option>
+                    <option>2023-24</option>
+                    <option>2022-23</option>
+                </select>
+            </p>
+            
+            <p>Semester: 
+                <select>
+                    <option value="">All Semesters</option>
+                    <option>Fall</option>
+                    <option>Spring</option>
+                </select>
+            </p>
+            
+            <p>Course: 
+                <select>
+                    <option value="">All Courses</option>
+                    <option>CS101</option>
+                    <option>MATH201</option>
+                </select>
+            </p>
+            
+            <button>Apply Filters</button>
+        </form>
+    </div>
+    
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Course</th>
+                <th>Internal</th>
+                <th>External</th>
+                <th>Total</th>
+                <th>Grade</th>
+                <th>Result Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CS101 - Programming</td>
+                <td>25</td>
+                <td>60</td>
+                <td>85</td>
+                <td>A</td>
+                <td>15-Dec-2023</td>
+            </tr>
+            <tr>
+                <td>MATH201 - Calculus</td>
+                <td>20</td>
+                <td>55</td>
+                <td>75</td>
+                <td>B</td>
+                <td>20-May-2024</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
